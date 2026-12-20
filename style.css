@@ -11,7 +11,7 @@
 @media(max-width:360px){.course{min-height:0}.course-image{height:140px}}
 
 /* Ver.3 About Accio */
-.about-more{margin-top:32px}.about-hero{background:linear-gradient(120deg,#fff4f8,#f2f9ff 58%,#f2fff5);padding:90px max(7%,calc((100vw - 1100px)/2))}.about-hero-inner{display:grid;grid-template-columns:1.25fr .75fr;gap:35px;align-items:center}.about-hero h1{font-size:clamp(35px,4.5vw,60px);line-height:1.45;margin:18px 0}.about-hero h1 span{color:#ef6684}.about-hero p{color:#5f6e80;max-width:630px;margin-bottom:26px}.about-character{text-align:center}.about-character img{max-width:100%;width:310px;border-radius:50%;box-shadow:0 18px 40px #263b5717}.about-values{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.about-value,.about-panel,.about-message{border-radius:24px;background:#fff;padding:30px;border:1px solid #e7edf4;box-shadow:0 8px 26px #2c45600a}.about-value h3{font-size:19px;margin:9px 0}.about-value p,.about-panel p,.about-message p{color:#5f6e80}.about-number{font-size:13px;font-weight:900;color:#ec6b8b}.about-split{display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}.about-panel{background:#fff}.about-panel h3{margin-top:0}.about-panel li{padding:7px 0;font-weight:700}.about-panel ul{padding-left:22px}.about-note{font-size:12px}.about-message{max-width:820px}.header nav a[aria-current="page"]{color:#df5d80}@media(max-width:700px){.about-hero{padding:55px 7%}.about-hero-inner,.about-split,.about-values{grid-template-columns:1fr}.about-character img{width:220px}.about-value,.about-panel,.about-message{padding:24px}}
+.about-more{margin-top:32px}.about-hero{background:linear-gradient(120deg,#fff4f8,#f2f9ff 58%,#f2fff5);padding:90px max(7%,calc((100vw - 1100px)/2))}.about-hero-inner{display:grid;grid-template-columns:1.25fr .75fr;gap:35px;align-items:center}.about-hero h1{font-size:clamp(35px,4.5vw,60px);line-height:1.45;margin:18px 0}.about-hero h1 span{color:#ef6684}.about-hero p{color:#5f6e80;max-width:630px;margin-bottom:26px}.about-character{text-align:center}.about-character img{max-width:100%;width:310px;height:auto}.about-values{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.about-value,.about-panel,.about-message{border-radius:24px;background:#fff;padding:30px;border:1px solid #e7edf4;box-shadow:0 8px 26px #2c45600a}.about-value h3{font-size:19px;margin:9px 0}.about-value p,.about-panel p,.about-message p{color:#5f6e80}.about-number{font-size:13px;font-weight:900;color:#ec6b8b}.about-split{display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}.about-panel{background:#fff}.about-panel h3{margin-top:0}.about-panel li{padding:7px 0;font-weight:700}.about-panel ul{padding-left:22px}.about-note{font-size:12px}.about-message{max-width:820px}.header nav a[aria-current="page"]{color:#df5d80}@media(max-width:700px){.about-hero{padding:55px 7%}.about-hero-inner,.about-split,.about-values{grid-template-columns:1fr}.about-character img{width:220px}.about-value,.about-panel,.about-message{padding:24px}}
 
 /* Ver.4: prominent About CTA and course details */
 .about-cta{background:linear-gradient(110deg,#f66d3e,#ed8747);color:#fff;border:0;font-size:16px;font-weight:900;padding:16px 32px;box-shadow:0 8px 22px #d9683850;display:inline-flex;align-items:center;gap:12px;justify-content:center}
@@ -163,3 +163,36 @@ footer img{width:175px;height:90px}
 
 /* Robloxコースの学習イメージ */
 .roblox-lesson-image{margin:18px 0 20px;max-width:560px}.roblox-lesson-image img{display:block;width:100%;height:auto;border-radius:16px}.roblox-lesson-image figcaption{margin-top:5px;color:#66758a;font-size:0.8rem}
+
+
+/* The home page mascot appears once when the page opens. */
+.hero-art .hero-mascot {
+  height: auto;
+  border-radius: 0;
+  box-shadow: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hero-art .hero-mascot {
+    animation: mascot-enter 950ms ease-out both;
+  }
+}
+@keyframes mascot-enter {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.exam-detail-typing {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: center;
+}
+.exam-detail-typing .exam-photo {
+  aspect-ratio: auto;
+  margin: 0;
+}
+.exam-detail-typing a { text-decoration: underline; }
+@media (max-width: 700px) {
+  .exam-detail-typing { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+}
