@@ -10,6 +10,8 @@ const menu=document.querySelector('.menu');const nav=document.querySelector('#na
   const download = document.querySelector('#roadmap-download');
   const fullImage = document.querySelector('#roadmap-full-image');
   const courseLinks = document.querySelector('#roadmap-course-links');
+  const extraPages = document.querySelector('#roadmap-extra-pages');
+  const pageNote = document.querySelector('#roadmap-page-note');
   let lastTrigger = null;
   document.querySelectorAll('[data-roadmap]').forEach(card => {
     card.addEventListener('click', event => {
@@ -19,9 +21,15 @@ const menu=document.querySelector('.menu');const nav=document.querySelector('#na
       const title = card.querySelector('.roadmap-card-title').textContent;
       lastTrigger = card;
       heading.textContent = title;
-      preview.src = card.getAttribute('href');
-      preview.alt = title + 'の学習ロードマップ（学習の流れと目標）';
-      fullImage.href = card.getAttribute('href');
+      const pageSrc = card.dataset.preview || card.getAttribute('href');
+      preview.src = pageSrc;
+      preview.alt = title + 'の資料';
+      fullImage.href = pageSrc;
+      const pages = document.getElementById('roadmap-' + id + '-pages');
+      extraPages.replaceChildren();
+      if (pages) extraPages.append(pages.content.cloneNode(true));
+      pageNote.hidden = !pages;
+      fullImage.textContent = pages ? '1ページ目の画像を大きく開く ↗' : '画像を大きく開く ↗';
       download.href = 'assets/roadmaps/' + id + '.pdf';
       download.download = title + '.pdf';
       dialog.style.setProperty('--dialog-accent', card.style.getPropertyValue('--roadmap-accent'));

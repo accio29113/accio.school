@@ -238,3 +238,31 @@ body.roadmap-modal-open{overflow:hidden}
 @media(max-width:900px){.roadmap-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.roadmap-card,.roadmap-card:nth-of-type(4),.roadmap-card:nth-of-type(5){grid-column:auto}.roadmap-card:last-of-type{grid-column:1 / -1;width:calc((100% - 16px)/2);justify-self:center}.roadmap-card-title{font-size:19px}}
 @media(max-width:600px){#roadmaps{scroll-margin-top:75px}.roadmap-grid{grid-template-columns:minmax(0,1fr);gap:12px}.roadmap-card,.roadmap-card:last-of-type{width:auto;grid-column:auto;justify-self:stretch;flex-direction:row;align-items:center;gap:13px;padding:10px;border-radius:18px}.roadmap-art{width:100px;height:100px;flex:0 0 100px;border-radius:12px;object-fit:cover}.roadmap-card-copy{padding:3px 4px 3px 0;gap:3px}.roadmap-card-title{font-size:16px}.roadmap-card-description{font-size:12px}.roadmap-card-action{font-size:12px;padding-top:3px}.roadmap-dialog{width:96vw;max-height:94dvh;border-radius:16px}.roadmap-dialog-top{padding:10px 12px}.roadmap-dialog-content{padding:12px 10px 16px}.roadmap-view-actions a{font-size:12px;padding:8px 10px}.roadmap-course-links a{font-size:12px}.roadmap-dialog-top h2{overflow-wrap:anywhere}}
 @media(prefers-reduced-motion:reduce){.roadmap-card{transition:none}.roadmap-card:hover{transform:none}}
+
+/* 学習ロードマップ7種類と補足資料 */
+.roadmap-basis{margin:14px auto 0;font-size:14px;line-height:1.8;color:#554574!important}
+.roadmap-grid{grid-template-columns:repeat(24,minmax(0,1fr));gap:16px}
+.roadmap-grid .roadmap-card{grid-column:span 6}
+.roadmap-grid .roadmap-card:nth-of-type(5){grid-column:4 / span 6}
+.roadmap-grid .roadmap-card:nth-of-type(6){grid-column:10 / span 6}
+.roadmap-grid .roadmap-card:nth-of-type(7){grid-column:16 / span 6}
+.roadmap-grid .roadmap-card-title{font-size:clamp(16px,1.5vw,19px)}
+.roadmap-grid .roadmap-art{height:152px}
+.roadmap-resources{margin:42px auto 0;border-top:1px solid #e2dced;padding-top:27px}
+.roadmap-resources h3{font-size:clamp(18px,2.3vw,25px);color:#554574;text-align:center;margin:0 0 21px}
+.roadmap-resource-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.roadmap-resource-card{display:flex;gap:15px;align-items:center;color:var(--roadmap-accent);background:var(--roadmap-bg);border:1px solid #e8e1ed;border-radius:22px;padding:13px;min-width:0;box-shadow:0 8px 24px #35405c0b;transition:transform .22s,box-shadow .22s}
+.roadmap-resource-card .roadmap-art{flex:0 0 122px;width:122px;height:122px}
+.roadmap-resource-card .roadmap-card-copy{padding:6px 4px 6px 0;min-width:0}
+.roadmap-resource-card .roadmap-card-title{font-size:clamp(15px,1.7vw,20px)}
+.roadmap-resource-card:hover{transform:translateY(-3px);box-shadow:0 12px 28px #34405c1b}
+.roadmap-resource-card:focus-visible,.roadmap-page-link:focus-visible{outline:3px solid #7655a4;outline-offset:3px}
+.roadmap-resource-note{font-size:12px!important;line-height:1.8;max-width:870px;margin:17px auto 0;text-align:center}
+.roadmap-page-note{text-align:center;font-size:13px!important;color:#62557a!important;margin:0 0 12px}
+.roadmap-page-note[hidden]{display:none}
+.roadmap-extra-pages{display:grid;gap:14px}
+.roadmap-extra-pages:not(:empty){margin-top:14px}
+.roadmap-page-link{display:block}
+@media(max-width:1000px) and (min-width:601px){.roadmap-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.roadmap-grid .roadmap-card,.roadmap-grid .roadmap-card:nth-of-type(n){grid-column:auto;width:auto;justify-self:stretch}.roadmap-grid .roadmap-card:last-of-type{grid-column:1 / -1;width:calc((100% - 16px)/2);justify-self:center}.roadmap-resource-card .roadmap-art{width:95px;height:95px;flex-basis:95px}}
+@media(max-width:600px){.roadmap-basis{font-size:13px}.roadmap-grid,.roadmap-resource-grid{grid-template-columns:minmax(0,1fr);gap:12px}.roadmap-grid .roadmap-card,.roadmap-grid .roadmap-card:nth-of-type(n){grid-column:auto;width:auto;justify-self:stretch}.roadmap-grid .roadmap-art{height:100px}.roadmap-grid .roadmap-card-title{font-size:16px}.roadmap-resources{margin-top:30px;padding-top:20px}.roadmap-resource-card{gap:13px;padding:10px;border-radius:18px}.roadmap-resource-card .roadmap-art{width:100px;height:100px;flex:0 0 100px}.roadmap-resource-card .roadmap-card-title{font-size:16px}.roadmap-resource-note{text-align:left}}
+@media(prefers-reduced-motion:reduce){.roadmap-resource-card{transition:none}.roadmap-resource-card:hover{transform:none}}
