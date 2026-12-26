@@ -196,3 +196,7 @@ footer img{width:175px;height:90px}
 @media (max-width: 700px) {
   .exam-detail-typing { grid-template-columns: minmax(0, 1fr); gap: 18px; }
 }
+
+/* 通塾受付のご案内 */
+.enrollment-note{line-height:1.8;margin:16px 0;padding:12px 16px;background:#eff9fd;border:1px solid #dceef6;border-radius:12px;font-size:14px;color:#43576f!important;}
+.enrollment-note strong{color:#253447;}
